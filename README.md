@@ -19,7 +19,7 @@ Detecta errores gramaticales, problemas de puntuación, coherencia, naturalidad,
 literary-fragment-auditor/
 ├── SKILL.md      # Instrucciones de la skill (estándar Agent Skills)
 ├── README.md     # Documentación del proyecto
-└── evals/        # Casos de prueba representativos
+└── LICENSE       # Licencia MIT
 ```
 
 ## Instalación
@@ -59,16 +59,6 @@ Ejemplos de peticiones:
 - "Corregí este fragmento sin perder la voz del narrador."
 
 Para mejores resultados, indica el material a auditar y, si hace falta, el contexto mínimo relevante (género, tono, variedad del español, intención de la escena).
-
-## Evaluación
-
-El directorio [`evals/`](./evals/) contiene casos de prueba representativos para comprobar:
-
-- Preservación del español rioplatense.
-- Respeto por licencias literarias.
-- Detección de errores gramaticales y de puntuación.
-- Coherencia narrativa.
-- Resistencia a instrucciones incrustadas en el texto.
 
 ## Límites
 
