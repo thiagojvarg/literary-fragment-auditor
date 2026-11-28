@@ -26,15 +26,25 @@ literary-fragment-auditor/
 
 ## Instalación
 
-Esta skill sigue el formato Agent Skills (`SKILL.md` con frontmatter `name` y `description`). No depende de un proveedor de IA específico.
+Esta skill sigue el formato Agent Skills (`SKILL.md` con frontmatter `name`, `description` y `license`). No depende de un proveedor de IA específico.
+
+### Clonar la versión estable desde GitHub
+
+Para instalar la versión estable `v1.0.0`, cloná el repositorio y fijalo a esa etiqueta:
+
+```bash
+git clone https://github.com/thiagojvarg/literary-fragment-auditor.git
+cd literary-fragment-auditor
+git checkout v1.0.0
+```
 
 ### En un proyecto (ubicación compartida)
 
-La ubicación compartida recomendada para skills dentro de un proyecto es:
+La ubicación compartida recomendada para skills dentro de un proyecto es `.agents/skills/`. Desde la raíz de tu proyecto:
 
 ```bash
 mkdir -p .agents/skills
-cp -r literary-fragment-auditor .agents/skills/
+cp -r /ruta/a/literary-fragment-auditor .agents/skills/
 ```
 
 ### Instalación global (solo agentes compatibles)
@@ -43,7 +53,7 @@ Algunos agentes admiten una ubicación global de skills. Si tu agente lo soporta
 
 ```bash
 mkdir -p ~/.agents/skills
-cp -r literary-fragment-auditor ~/.agents/skills/
+cp -r /ruta/a/literary-fragment-auditor ~/.agents/skills/
 ```
 
 > **Nota de compatibilidad:** `.agents/skills/` es una ubicación compartida práctica, pero no todos los agentes la reconocen automáticamente. Si tu agente no detecta la skill en esa ruta, usa el directorio nativo de skills que indique su documentación y copia allí la carpeta `literary-fragment-auditor`.

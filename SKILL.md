@@ -1,6 +1,7 @@
 ---
 name: literary-fragment-auditor
 description: Use when the user asks to audit, review, or correct a literary text, fragment, sentence, paragraph, or scene (fragmento, texto, párrafo, oración, escena), or asks whether a sentence or construction is well written or correct («¿Está bien escrita esta frase?», «¿Es correcta esta construcción?»). Checks grammar, punctuation, coherence, naturalness, clarity, plausibility, and narrative quality while preserving the author's voice. Works with literary texts from any genre, author, or project.
+license: MIT
 ---
 
 # Literary Fragment Auditor
