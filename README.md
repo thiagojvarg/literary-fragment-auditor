@@ -1,6 +1,6 @@
 # Literary Fragment Auditor
 
-**Versión actual:** v1.0.0
+**Versión actual:** v1.0.1
 
 Skill basada en el estándar [Agent Skills](https://agentskills.io/specification), independiente de proveedor, para auditar textos literarios sueltos de cualquier género, autor o proyecto: oraciones, párrafos, fragmentos y escenas.
 
@@ -30,12 +30,12 @@ Esta skill sigue el formato Agent Skills (`SKILL.md` con frontmatter `name`, `de
 
 ### Clonar la versión estable desde GitHub
 
-Para instalar la versión estable `v1.0.0`, cloná el repositorio y fijalo a esa etiqueta:
+Para instalar la versión estable `v1.0.1`, cloná el repositorio y fijalo a esa etiqueta:
 
 ```bash
 git clone https://github.com/thiagojvarg/literary-fragment-auditor.git
 cd literary-fragment-auditor
-git checkout v1.0.0
+git checkout v1.0.1
 ```
 
 ### En un proyecto (ubicación compartida)
