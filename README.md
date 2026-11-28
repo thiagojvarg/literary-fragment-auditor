@@ -1,5 +1,7 @@
 # Literary Fragment Auditor
 
+**Versión actual:** v1.0.0
+
 Skill basada en el estándar [Agent Skills](https://agentskills.io/specification), independiente de proveedor, para auditar textos literarios sueltos de cualquier género, autor o proyecto: oraciones, párrafos, fragmentos y escenas.
 
 Detecta errores gramaticales, problemas de puntuación, coherencia, naturalidad, claridad y plausibilidad, preservando la voz del autor.
@@ -59,6 +61,14 @@ Ejemplos de peticiones:
 - "Corregí este fragmento sin perder la voz del narrador."
 
 Para mejores resultados, indica el material a auditar y, si hace falta, el contexto mínimo relevante (género, tono, variedad del español, intención de la escena).
+
+## Versionado
+
+El proyecto sigue [Semantic Versioning](https://semver.org/lang/es/) (`MAJOR.MINOR.PATCH`).
+
+- **PATCH**: correcciones menores.
+- **MINOR**: nuevas funcionalidades compatibles.
+- **MAJOR**: cambios incompatibles o modificaciones importantes.
 
 ## Límites
 
